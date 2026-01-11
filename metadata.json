@@ -1,0 +1,7 @@
+{
+  "name": "VAULTCUT – Professional Grooming Marketplace",
+  "description": "A luxury barber marketplace platform connecting discerning clients with elite grooming professionals in real-time.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
